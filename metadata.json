@@ -1,0 +1,5 @@
+{
+  "name": "InclusiveEdu v.0.0.1",
+  "description": "An inclusive education ecosystem for children with special needs, featuring diagnosis-specific learning paths, gamified exercises, and progress monitoring.",
+  "requestFramePermissions": ["microphone"]
+}
