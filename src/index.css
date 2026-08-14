@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-[#4b4b4b] antialiased bg-[#e0eddb];
+  }
+}
+
+@layer components {
+  .duo-button {
+    @apply relative font-black uppercase tracking-wider transition-all active:translate-y-1 active:shadow-none;
+  }
+  
+  .duo-card {
+    @apply bg-white border-2 border-[#cad5c5] rounded-3xl p-6 transition-all;
+  }
+}
